@@ -8,7 +8,7 @@ Muse のエージェントが、Irodori-TTS を公式経路だけで導入・高
 
 > このスキルをインストールして：https://github.com/eris-roomie/irodori-tts-voice-skill
 
-あとは Muse が SKILL（`SKILL.md`）を読んで進めます。人間がやるのは、3つの関門で声を聴いて選ぶだけです。
+あとは Muse が SKILL（`SKILL.md`）を読んで進めます。人間がやるのは、2つの関門で声を聴いて選ぶだけです。
 
 ## この SKILL の方針
 
